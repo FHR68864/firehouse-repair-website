@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171719">
+  <meta name="description" content="Firehouse Repair LLC in Palmer, Nebraska provides automotive, truck, diesel and agricultural diagnostics, repairs and maintenance, plus hydraulic hoses, roller chains and aftermarket accessories.">
+  <title>Firehouse Repair LLC | Palmer, Nebraska</title>
+  <style>
+    :root{--red:#a71925;--red2:#d52b35;--ink:#171719;--steel:#303238;--white:#f7f7f5;--muted:#b9b9bd;--line:#4a4b50}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:#111214;color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit} .wrap{width:min(1120px,92%);margin:auto}
+    .topbar{background:#080809;border-bottom:3px solid var(--red);font-size:.9rem}
+    .topbar .wrap{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:9px 0;flex-wrap:wrap}
+    .topbar a{text-decoration:none;color:#fff;font-weight:700}
+    header{background:linear-gradient(135deg,#26272b,#101113 70%);border-bottom:1px solid #45464a}
+    .head{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:18px;min-width:0}
+    .brand img{width:128px;height:128px;object-fit:contain;background:#fff;border-radius:5px}
+    .brand h1{font-size:clamp(1.4rem,3vw,2.3rem);line-height:1.05;margin:0;text-transform:uppercase;letter-spacing:.04em}
+    .brand p{margin:8px 0 0;color:#d4d4d6;font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:.78rem}
+    nav{display:flex;gap:19px;flex-wrap:wrap;justify-content:flex-end}
+    nav a{text-decoration:none;color:#eee;font-weight:700;font-size:.92rem}
+    nav a:hover{color:#ff6b73}
+    .hero{position:relative;overflow:hidden;background:linear-gradient(115deg,rgba(12,12,13,.96),rgba(25,25,28,.88)),repeating-linear-gradient(135deg,#3c3d41 0,#3c3d41 2px,#27282c 2px,#27282c 7px);border-bottom:5px solid var(--red)}
+    .hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 82% 40%,rgba(174,25,37,.28),transparent 48%)}
+    .hero .wrap{position:relative;z-index:1;padding:84px 0 78px}
+    .eyebrow{color:#ff6c74;font-weight:900;text-transform:uppercase;letter-spacing:.2em;font-size:.82rem}
+    h2{font-size:clamp(2.4rem,6vw,4.7rem);line-height:1.02;text-transform:uppercase;margin:14px 0 18px;max-width:800px}
+    .hero p{font-size:1.15rem;color:#ddd;max-width:690px;margin:0 0 28px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:13px 20px;text-decoration:none;font-weight:900;text-transform:uppercase;letter-spacing:.04em;border:2px solid var(--red);background:var(--red);color:#fff;border-radius:3px}
+    .btn.secondary{background:transparent;border-color:#bfc0c4}
+    .btn:hover{filter:brightness(1.15)}
+    .stripe{height:8px;background:repeating-linear-gradient(135deg,#999 0,#999 3px,#444 3px,#444 7px)}
+    section{padding:70px 0}
+    .section-title{font-size:clamp(1.8rem,4vw,2.8rem);text-transform:uppercase;margin:0 0 12px;line-height:1.1}
+    .lead{color:#c6c6ca;max-width:760px;margin:0 0 30px}
+    .redline{width:76px;height:5px;background:var(--red);margin:16px 0 25px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .tile{background:linear-gradient(145deg,#28292d,#1b1c1f);border:1px solid #45464a;border-top:4px solid var(--red);padding:22px;border-radius:3px}
+    .tile .num{font-size:.78rem;color:#ff7279;font-weight:900;letter-spacing:.15em}
+    .tile h3{margin:7px 0 8px;text-transform:uppercase;font-size:1.15rem}
+    .tile p{margin:0;color:#c7c7cb;font-size:.96rem}
+    .darkband{background:linear-gradient(120deg,#8f111c,#5e0d15);border-top:1px solid #d94b54;border-bottom:1px solid #d94b54}
+    .darkband .wrap{display:flex;align-items:center;justify-content:space-between;gap:25px;flex-wrap:wrap}
+    .darkband h2{font-size:clamp(1.7rem,4vw,2.6rem);margin:0;max-width:700px}
+    .darkband p{margin:8px 0 0;color:#f0dfe0}
+    .darkband .btn{background:#111;border-color:#111}
+    .brands{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+    .brandtag{border:1px solid #65666b;background:#222327;padding:11px 15px;font-weight:900;text-transform:uppercase;letter-spacing:.04em}
+    .about{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+    .since{background:linear-gradient(145deg,#292a2e,#17181b);border:1px solid #4b4c50;padding:30px;text-align:center;box-shadow:8px 8px 0 #760e18}
+    .since strong{display:block;font-size:3.5rem;line-height:1;color:#ef444e}
+    .since span{display:block;text-transform:uppercase;font-weight:900;letter-spacing:.15em;margin-top:12px}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .contact-card{background:#202125;border:1px solid #48494e;padding:24px}
+    .contact-card h3{margin:0 0 8px;text-transform:uppercase}
+    .contact-card p{margin:0;color:#ccc}
+    .contact-card a{color:#fff;font-weight:800}
+    .hours{width:100%;border-collapse:collapse;margin-top:10px}
+    .hours td{padding:8px 0;border-bottom:1px solid #444}
+    .hours td:last-child{text-align:right;font-weight:700}
+    footer{background:#080809;border-top:4px solid var(--red);padding:25px 0;color:#aaa;font-size:.9rem}
+    footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.head{align-items:flex-start;flex-direction:column}.brand img{width:100px;height:100px}nav{justify-content:flex-start}.hero .wrap{padding:62px 0}.grid{grid-template-columns:1fr 1fr}.about,.contact-grid{grid-template-columns:1fr}}
+    @media(max-width:480px){.grid{grid-template-columns:1fr}.topbar .wrap{align-items:flex-start;flex-direction:column}.brand{gap:12px}.brand img{width:82px;height:82px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap">
+    <span>2471 61A Spur · Palmer, Nebraska</span>
+    <span><a href="tel:+13088943000">CALL / TEXT: 308-894-3000</a></span>
+  </div></div>
+  <header><div class="wrap head">
+    <div class="brand">
+      <img src="assets/firehouse-repair-logo.webp" alt="Firehouse Repair LLC logo">
+      <div><h1>Firehouse Repair LLC</h1><p>Palmer, Nebraska · Est. 2016</p></div>
+    </div>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a><a href="#accessories">Parts & Accessories</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+  </div></header>
+  <main>
+    <section class="hero"><div class="wrap">
+      <div class="eyebrow">Locally owned · Palmer, NE</div>
+      <h2>Built to work.<br>Ready to roll.</h2>
+      <p>Automotive, truck, diesel and agricultural diagnostics, repairs and maintenance. From the shop to the field, count on Firehouse Repair for dependable service and practical solutions.</p>
+      <div class="actions"><a class="btn" href="tel:+13088943000">Call 308-894-3000</a><a class="btn secondary" href="#services">Explore our services</a></div>
+    </div></section>
+    <div class="stripe"></div>
+    <section id="services"><div class="wrap">
+      <div class="eyebrow">What we do</div><h2 class="section-title">Shop services</h2><div class="redline"></div>
+      <p class="lead">Diagnostics, repairs and maintenance for the vehicles and equipment you depend on.</p>
+      <div class="grid">
+        <article class="tile"><div class="num">01 / AUTO</div><h3>Automotive</h3><p>Vehicle diagnostics, repair and routine maintenance to help keep you moving.</p></article>
+        <article class="tile"><div class="num">02 / TRUCK</div><h3>Truck service</h3><p>Diagnostics, repairs and maintenance for trucks and work vehicles.</p></article>
+        <article class="tile"><div class="num">03 / DIESEL</div><h3>Diesel</h3><p>Diesel diagnostics, repair and maintenance for hard-working equipment.</p></article>
+        <article class="tile"><div class="num">04 / AG</div><h3>Agricultural</h3><p>Diagnostics, repairs and maintenance for agricultural equipment.</p></article>
+        <article class="tile"><div class="num">05 / HYDRAULICS</div><h3>Hydraulic hoses</h3><p>We make hydraulic hoses to help get your equipment back to work.</p></article>
+        <article class="tile"><div class="num">06 / DRIVE</div><h3>Roller chains</h3><p>Roller chain sales and service solutions for your equipment needs.</p></article>
+      </div>
+    </div></section>
+    <section class="darkband" id="accessories"><div class="wrap">
+      <div><h2>Parts, hitches & truck accessories</h2><p>Authorized NAPA Auto Care Center, plus trusted aftermarket brands.</p></div>
+      <a class="btn" href="tel:+13088943000">Ask us about your project</a>
+    </div></section>
+    <section><div class="wrap">
+      <div class="eyebrow">Brands & products</div><h2 class="section-title">Quality names. Work-ready gear.</h2><div class="redline"></div>
+      <p class="lead">Firehouse Repair LLC is an authorized NAPA Auto Care Center and a dealer for these aftermarket brands and more.</p>
+      <div class="brands"><span class="brandtag">NAPA Auto Care</span><span class="brandtag">B&W Hitches</span><span class="brandtag">Ranch Hand</span><span class="brandtag">Bedrock Truck Beds</span><span class="brandtag">And more</span></div>
+    </div></section>
+    <section id="about" style="background:#1b1c1f"><div class="wrap about">
+      <div><div class="eyebrow">Our story</div><h2 class="section-title">Locally owned. Built on hard work.</h2><div class="redline"></div>
+        <p class="lead">Firehouse Repair LLC has been owned and operated by Jeremy &amp; Sarah Davis since January 2016. We're proud to serve Palmer and the surrounding area with automotive, truck, diesel and agricultural repair services.</p>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+      <div class="since"><strong>2016</strong><span>Owned & operated by<br>Jeremy &amp; Sarah Davis</span></div>
+    </div></section>
+    <section id="contact"><div class="wrap">
+      <div class="eyebrow">Get in touch</div><h2 class="section-title">Let's get you back to work.</h2><div class="redline"></div>
+      <p class="lead">Call or text the shop to ask about service, parts, hydraulic hoses or roller chains.</p>
+      <div class="contact-grid">
+        <div class="contact-card"><h3>Find the shop</h3><p>2471 61A Spur<br>Palmer, Nebraska</p><p style="margin-top:15px"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=2471+61A+Spur%2C+Palmer%2C+Nebraska">Get directions ↗</a></p></div>
+        <div class="contact-card"><h3>Call or text</h3><p><a href="tel:+13088943000">308-894-3000</a></p><p style="margin-top:7px"><a href="sms:+13088943000">Send a text message</a></p></div>
+        <div class="contact-card"><h3>Shop hours</h3>
+          <table class="hours"><tr><td>Monday – Friday</td><td>8:00 AM – 5:30 PM</td></tr><tr><td>Saturday</td><td>8:00 AM – 12:00 PM</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table>
+        </div>
+        <div class="contact-card"><h3>Firehouse Repair LLC</h3><p>Automotive · Truck · Diesel · Agricultural<br>Diagnostics · Repairs · Maintenance<br>Hydraulic hoses · Roller chains</p></div>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="wrap"><span>© <span id="year">2026</span> Firehouse Repair LLC · Palmer, Nebraska</span><span>Owned &amp; operated by Jeremy &amp; Sarah Davis</span></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
